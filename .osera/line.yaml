@@ -109,3 +109,4 @@ members:
   - org.apache.cxf.services.xkms:cxf-services-xkms-service
   - org.apache.cxf.services.xkms:cxf-services-xkms-x509-handlers
   - org.apache.cxf.services.xkms:cxf-services-xkms-x509-repo-ldap
+  - org.apache.cxf:cxf-rt-rs-service-description-common-openapi
